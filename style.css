@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+ /* <!--Trabalho feito por: Yuri Bermudes De Freitas ,Fernando Nunes Silvestre,Jhuan Pansutti Coelho,Alexandre Linhares Dias. -->*/
+
+ /*Codigo de estilização geral das paginas*/
+body {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff; 
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex-grow: 1;
+}
+.container {
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 0 20px;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h5 {
+    color: #27211a;
+}
+
+h1 {
+    font-size: 2.5em;
+    border-bottom: 3px solid rgb(165, 163, 103);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+body {
+    padding-top: 100px; 
+}
+
+/* Container do Header para dar espaçamento nas laterais */
+.container-header {
+    padding-left: 5%;
+    padding-right: 5%;
+    max-width: 100%;
+}
+
+/* Configuração da Barra de Navegação */
+header .navbar {
+    background-color: #2b2520!important; 
+    padding:  0; 
+    transition: all 0.3s ease; 
+}
+
+/* Configuração do Logo */
+header .navbar-brand img {
+    height: 70px; 
+    width: auto;
+    transition: transform 0.3s;
+}
+
+header .navbar-brand img:hover {
+    transform: scale(1.05); 
+}
+
+/* Configuração dos Links dos Textos */
+.navbar-nav .nav-link {
+    color: white !important; 
+    font-weight: 800; 
+    font-size: 18px;  
+    padding: 10px 20px !important; 
+    text-transform: uppercase; 
+    position: relative;
+}
+
+/* Codigo de estilizaç do efeito de passar o mouse nos links */
+.navbar-nav .nav-link:hover {
+    color:#ffffff !important; 
+    background-color: transparent; 
+}
+
+/*Codigo de estilização da linha embaixo do link ao passar o mouse*/
+.navbar-nav .nav-link::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 3px;
+    background: rgb(255, 255, 255);
+    transition: width .3s;
+    margin-top: 5px;
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 100%;
+}
+
+/* Ajuste do botão hambúrguer para aparecer no fundo branco */
+.navbar-toggler {
+    border: none; 
+}
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(0, 0, 0, 0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    /* Esse código acima garante que o ícone seja preto (para ver no fundo branco) */
+}
+
+
+
+/* --- Footer --- */
+footer {
+    background-color: #2b2520;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-family: Arial, sans-serif;
+    border-top: 4px solid rgb(165, 163, 103);
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: rgb(165, 117, 39);
+}
+
+
+/* --- Estilo do menu dropdown --- */
+
+/* Ajuste da caixinha que desce */
+.dropdown-menu {
+    border-radius: 0px; 
+    margin-top: 0; 
+    background-color: #ffffff;
+}
+
+
+.dropdown-item {
+    color: #333; 
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+/* Efeito ao passar o mouse nos itens da lista */
+.dropdown-item:hover {
+    background-color: #f4f4f4; 
+    color: rgb(122, 85, 27); 
+    padding-left: 25px; 
+}
+
+/*Fazer o menu abrir ao passar o mouse */
+
+/* Isso só funciona em telas grandes (Desktop), no celular continua sendo clique */
+@media (min-width: 992px) {
+    .nav-item.dropdown:hover .dropdown-menu {
+        display: inline-block;
+        animation: fadeIn 0.5s; 
+    }
+}
+
+/* Animação suave para o menu aparecer */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

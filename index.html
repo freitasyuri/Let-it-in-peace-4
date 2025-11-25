@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início - Let it in peace</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="style.css" rel="stylesheet" type="text/css">
+    <link rel="icon" type="image/png" sizes="32x32" href="assests/clima (1).png">
+    <style>
+        /* --- 1. header --- */
+        #mainNav {
+            background-color: transparent !important;
+            box-shadow: none !important;
+            padding-left: 5%;
+            padding-right: 5%;
+            padding: 15px 0; 
+            padding: 10px 20px;
+            transition: all 0.4s ease-in-out;
+        }
+
+        /* Texto Branco no topo */
+        #mainNav .nav-link {
+            color: #ffffff !important; 
+            font-weight: 600;
+            text-shadow: 0 1px 4px rgba(0,0,0,0.8);
+            transition: color rgb(165, 163, 103) 0.4s ease;
+        }
+
+        #mainNav .navbar-brand img {
+            height: 80px; 
+            transition: height 0.4s ease;
+            filter: drop-shadow(4px 2px 4px rgba(0, 0, 0, 0.5));
+        }
+        
+        /* Botão Mobile */
+        .navbar-toggler {
+            background-color: transparent;
+            border: none;
+        }
+
+        /* --- ESTADO "ROLAGEM" (Fica branco ao descer) --- */
+        #mainNav.shrink {
+            background-color: #2b2520!important;
+            box-shadow: 0 4px 15px white !important;
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+
+        #mainNav.shrink .nav-link {
+            color: #ffffff !important;
+            text-shadow: none;
+        }
+
+        #mainNav.shrink .navbar-brand img {
+            height: 45px;
+            filter: none;
+        }
+
+        /* --- 2. CARROSSEL (Swiper) --- */
+        .hero-slider-container {
+            width: 100%;
+            height: 550px;
+            position: relative;
+            margin-top: 0; 
+            z-index: 1; 
+        }
+
+        .swiper {
+            width: 100%;
+            height: 100%;
+        }
+
+        .swiper-slide {
+            cursor: grab;
+        }
+
+        .swiper-slide img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* --- SETAS DE NAVEGAÇÃO --- */
+        .swiper-button-next, .swiper-button-prev {
+            background-color: rgba(0, 0, 0, 0.5);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            color: #ffffff;
+            transition: background-color 0.3s;
+        }
+
+        .swiper-button-next:hover, .swiper-button-prev:hover {
+            background-color: rgba(0, 0, 0, 0.9);
+        }
+
+        .swiper-button-next:after, .swiper-button-prev:after {
+            font-size: 20px; 
+            font-weight: bold;
+        }
+        
+        /* Paginação */
+        .swiper-pagination-bullet {
+            background: #fff;
+            opacity: 0.6;
+            width: 12px; height: 12px;
+            margin: 0 8px !important;
+        }
+        .swiper-pagination-bullet-active {
+            opacity: 1;
+            background: #ffffff;
+            transform: scale(1.6);
+        }
+
+        body { padding-top: 0; font-family:  "Outfit", sans-serif;}
+    </style>
+</head>
+<body>
+   <header>
+        <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+            <div class="container-fluid container-header">
+                
+                <a class="navbar-brand" href="index.html">
+                    <img src="assests/Deixe_em_paz-removebg-preview (1).png" alt="Logo Let it in peace">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                        <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">&#9660;</a>
+                          <ul class="dropdown-menu border-0 shadow-sm">
+                                <li><a class="dropdown-item" href="atvxem.html">Pontos de vistas</a></li>
+                          </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                        <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Tópicos</a>
+                            <ul class="dropdown-menu border-0 shadow-sm">
+                                <li><a class="dropdown-item" href="fakenews.html">Notícias e informações falsas</a></li>
+                                <li><a class="dropdown-item" href="alcance.html">Dificuldade da visibilidade</a></li>
+                                <li><a class="dropdown-item" href="governosempresas.html">Obstáculos políticos e econômicos</a></li>
+                                <li><a class="dropdown-item" href="Fatores.html">Impulsionar causas climáticas</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="contatos.html">Contatos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Quiz2.0.html">Quiz 2.0</a></li>
+                    </ul>
+                </div>
+                
+                <div class="d-none d-lg-block" style="width: 100px;"></div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="hero-slider-container">
+            <div class="swiper myHeroSwiper">
+                <div class="swiper-wrapper">
+                    
+                    <div class="swiper-slide">
+                        <img src="assests/COp reu.jpg" alt="Montanhas">
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img src="assests/Brics.jpeg" alt="Floresta">
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?q=80&w=1974&auto=format&fit=crop" alt="Energia Eólica">
+                    </div>
+
+                </div>
+                
+                <div class="swiper-pagination"></div>
+                
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+            <!-- -->
+        <div class="container mt-5 mb-5">
+            <h1 class="display-4" style="text-align: center;">"COP 30"no Brasil: Como foi participação dos ativistas e empresas</h1>
+            <h3>Oque é a "COP 30" ?</h3>
+
+            <p>A COP é uma reunião anual entre os 198 países que assinaram, em 1992, um acordo para enfrentar o aquecimento global. A sigla significa “Conferência das Partes”, sendo que as partes são, justamente, os países que assinaram esse tratado.</p>
+
+            <h3>Como os ativistas partciparam dela </h3>
+
+               <p>Ativistas incluindo muitos jovens e estrangeiros, estão organizando protestos nas ruas de Belém(sediador da COP30) para exigir "ações concretas" e "decisões sérias" sobre as mudanças climáticas, pressionando os líderes e negociadores.</p>
+
+               <p>Os representantes desses grupos estã tendo acesso à "Zona Azul", onde ocorreram as negociações oficiais, reuniões técnicas e eventos paralelos. Isso permitiu que apresentassem suas demandas diretamente aos negociadores e líderes.</p>
+
+               <p>Ativistas buscaram coletar assinaturas durante a conferência para projetos específicos, como uma lei de iniciativa popular para a proteção das florestas.</p>
+
+            <h3>Participação das empresas </h3>
+               <p>Cerca de 150 empresas e associações estão participando da "COP 30", seja por meio de parcerias e oferta de hospedagem, e algumas empresas  estatais estão mobilizando infraestrutura e financiamento para a agenda climática, como exemplo o "Sebrae" apoia empresas da bioeconomia amazônica para que se conectem com mercados e fundos de investimento internacionais.</p>
+
+               <p>Além disso as empresas estão aproveitando a visibilidade global que esse evento traz para poder aumentar a visibilidade de suas marcas, e também para encontrar e exibir soluções que podem enfrentar desafios climáticos e ambientais do nosso planeta</p>
+            
+            <h3>Os ativistas e as empresas se relacionaram bem na "COP 30" ?</h3>
+             
+                <p>A recém-encerrada "COP 30" em Belém foi marcada por uma relação de "convivência forçada" entre ativistas e o setor privado. Se por um lado empresas buscaram se posicionar como financiadoras essenciais da transição climática, por outro, enfrentaram a vigilância implacável da sociedade civil.</p>
+
+                <p>Enquanto nos espaços oficiais formavam-se alianças para financiar a bioeconomia e a adaptação, nos corredores e nas ruas, ativistas e líderes indígenas denunciavam o greenwashing e a "captura corporativa" da conferência. O recado final da COP da Amazônia foi claro: o capital privado é necessário, mas não terá um "cheque em branco" sem garantir justiça social e proteção real dos territórios.</p>
+
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Let it in peace - Todos os direitos reservados</p>
+        <div class="d-flex justify-content-center gap-3">
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+            <a href="https://www.youtube.com" target="_blank">YouTube</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+     <script src="script2.js"></script>
+</body>
+</html>

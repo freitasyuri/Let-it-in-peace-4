@@ -1,0 +1,160 @@
+
+        /*Página exclusiva do Quiz*/
+        body {
+            
+            padding-top: 140px; 
+    
+            
+            font-family: "Outfit", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+            margin: 0;
+            background-color: #f4f4f4; 
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Container principal mais estreito */
+        .quiz-section {
+            background-color: #fff;
+            width: 100%;
+            max-width: 700px; 
+            margin: 20px auto; 
+            padding: 15px;     
+            border-radius: 5px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        /* Codigo de estilização das pergunta do Quiz */
+        .question-block {
+            display: flex;
+            align-items: stretch;
+            border: 1px solid #e3e3e3;
+            background-color: #fff;
+            margin-bottom: 15px; 
+        }
+
+        
+        .q-number {
+            background-color: #f7f7f7;
+            color: #555;
+            font-weight: bold;
+            font-size: 1.1em; 
+            width: 50px;      
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-right: 1px solid #e3e3e3;
+        }
+
+        /* Codigo de estilização do conteúdo das Perguntas */
+        .q-content {
+            padding: 12px 15px; 
+            width: 100%;
+        }
+
+        .q-text {
+            font-size: 1rem; 
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: #27211a;
+            line-height: 1.4;
+        }
+        
+
+        /* Codigo de estilização das Opções de Resposta */
+        .options label {
+            display: flex;
+            align-items: flex-start;
+            padding: 6px 8px; 
+            margin-bottom: 2px;
+            cursor: pointer;
+            border-radius: 3px;
+            transition: background 0.2s;
+            font-size: 0.95em; 
+            color: #444;
+        }
+
+        .options label:hover {
+            background-color: #f0f0f0;
+        }
+
+        .options input[type="radio"] {
+            margin-right: 10px;
+            margin-top: 4px;
+            transform: scale(1.1); 
+        }
+
+        /* Codigo de estilização da caixa de Resolução */
+        .explanation {
+            display: none;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #fff3cd;
+            border: 1px solid #ffeeba;
+            color: #856404;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+
+        /* Codigo de estilizaç do botão Conferir */
+        #submit-btn {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px; 
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+            display: block;
+            width: 100%;
+        }
+
+        #submit-btn:hover {
+            background-color: #218838;
+        }
+        /* Codigo de estilizaç do Botão de voltar*/
+        #submit-btn2 {
+            background-color: #000000;
+            color: white;
+            border: none;
+            padding: 10px 20px; 
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+            display: block;
+            width: 100%;
+        }
+
+        #submit-btn2:hover {
+            background-color: #2b2929;
+        }
+
+        /* Codigo de estilizaç do Resultado */
+        #result-container {
+            display: none;
+            margin-bottom: 15px;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1em;
+            border-radius: 5px;
+        }
+
+        /* Cores de Feedback */
+        .correct-answer { background-color: #d4edda !important; color: #155724; }
+        .wrong-answer { background-color: #f8d7da !important; color: #721c24; }
+
+        /* Ajuste para Celular */
+        @media (max-width: 600px) {
+            .q-number { width: 40px; font-size: 0.9em; }
+            .q-content { padding: 10px; }
+            .q-text { font-size: 0.95em; }
+        }
